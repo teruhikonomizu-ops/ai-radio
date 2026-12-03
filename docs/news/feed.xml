@@ -11,6 +11,33 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/4(金) OpenAIがCursor提供継続／円安で日米財務相会談</title>
+      <description>12/4(金) OpenAIがCursor提供継続／円安で日米財務相会談
+
+【AI】
+・OpenAIがSpaceX傘下のGrok Build（旧Cursor）へのモデル提供を継続
+・Perplexityが自律型AIハッカーの攻撃を検知、IntuitとOpenAIのNightFalconなど
+・Gemini 4 Live登場、Gemini 4 Argonは12/15にサポート終了、MolmoWeb 2も公開
+・AmazonがAI搭載玩具の販売を取り締まり
+・ラピダスが量産計画の見直しを検討
+・AI面接の体験会、本番AIの目標達成率調査、安川電機の双腕AIロボット
+
+【ニュース】
+・円安で日米財務相が会談、日銀の追加利上げの公算
+・ガソリン補助が段階的に縮小、原油等調達多角化法が成立
+・高市首相が経済見通しに潜在成長率を追加、税収格差や介護報酬の要望も
+・クールジャパン機構の廃止を提言、基金ガバナンス強化と高度専門職の見直し
+・水俣病認定訴訟で原告側の敗訴が確定
+・トランプ大統領がヘグセス国防長官の後任を検討と報道
+
+※AIが各社の公式配信をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-04/news-2026-12-04.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-04/news-2026-12-04.mp3" length="9639853" type="audio/mpeg"/>
+      <itunes:duration>0:10:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/3(木) Anthropic暗号研究／連合 春闘6%要求</title>
       <description>12/3(木) Anthropic暗号研究／連合 春闘6%要求
 
