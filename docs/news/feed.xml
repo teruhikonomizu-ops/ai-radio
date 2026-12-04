@@ -11,6 +11,33 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/5(土) 耐量子暗号の前倒し／防衛費の総額表明へ</title>
+      <description>12/5(土) 耐量子暗号の前倒し／防衛費の総額表明へ
+
+【AI】
+・Cloudflareが耐量子暗号への完全移行を2027年末に前倒し、NSAも勧告
+・NvidiaのHuang CEOが上院公聴会で迂回輸出の可能性を認める
+・AmazonがAI搭載おもちゃの販売規制を強化
+・OpenAIがAIアライメントの評価手法を解説
+・富士通が国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表
+・AirTrunkが国内に約3兆円のデータセンターを新設
+
+【ニュース】
+・米11月雇用統計は6000人減、円相場の動き
+・防衛費の総額、首相が来週にも表明へ／ロシア艦艇が尖閣周辺を航行
+・LINEヤフーなど相次ぐ情報漏えい
+・6〜8日は西日本中心に雨量が多い予報
+・ロシア西部の核関連施設で火災、5人死亡
+・インドネシア・パプア地方の暴動で62人死亡
+
+※AIが各社の公式配信をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Sat, 05 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-05/news-2026-12-05.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-05/news-2026-12-05.mp3" length="9683739" type="audio/mpeg"/>
+      <itunes:duration>0:10:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/4(金) OpenAIがCursor提供継続／円安で日米財務相会談</title>
       <description>12/4(金) OpenAIがCursor提供継続／円安で日米財務相会談
 
