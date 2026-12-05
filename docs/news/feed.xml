@@ -11,6 +11,33 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/6(日) エヌビディア内部統制不備／情報流出相次ぐ</title>
+      <description>12/6(日) エヌビディア内部統制不備／情報流出相次ぐ
+
+【AI】
+・OpenAIとAnthropicが暗号の弱点で共同声明、Chromeは3月にHTTPS証明書を信頼せず、DoorDashは情報流出
+・Nvidiaが内部統制の重大な不備を説明、フアンCEOの調査は続く
+・OpenAIの年間換算売上は約500億ドル、評価者への制限やカリフォルニア州の動き
+・TSMCがアリゾナ工場にさらに1000億ドル
+・YouTubeが完全AI楽曲を収益分配から除外
+・政府がAI行動計画、エッセンシャルサービスで導入加速
+
+【ニュース】
+・終盤国会で維新が消費税減税と定数削減の成立を主張、尖閣沖で中国海警局の船が領海侵入
+・福岡県議会で業務委託費の水増しなど不適正支出が判明
+・109シネマズやアララなど不正アクセスによる情報流出が相次ぐ
+・インフルエンザ患者数は1医療機関あたり15.74人
+・中国福建省のトンネル火災で26人死亡
+・パキスタンの鉱山関連施設が襲撃され人質事件に
+
+※AIが各社の公式配信をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Sun, 06 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-06/news-2026-12-06.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-06/news-2026-12-06.mp3" length="9594714" type="audio/mpeg"/>
+      <itunes:duration>0:10:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/5(土) 耐量子暗号の前倒し／防衛費の総額表明へ</title>
       <description>12/5(土) 耐量子暗号の前倒し／防衛費の総額表明へ
 
