@@ -3,13 +3,35 @@
   <channel>
     <title>朝のAI＆ニュース</title>
     <link>https://teruhikonomizu-ops.github.io/ai-radio/</link>
-    <description>世界と国内のAIニュース、続いて国内中心の一般ニュースを、AIが各社の公式配信をもとに要約し、AI音声でお届けする約10分の番組。毎朝5時ごろ自動更新。</description>
+    <description>世界と国内のAIニュース、続いて国内中心の一般ニュースを、AIが各社の公式配信やウェブ上の公開情報をもとに要約し、AI音声でお届けする約10分の番組。毎朝5時ごろ自動更新。</description>
     <language>ja</language>
     <atom:link href="https://teruhikonomizu-ops.github.io/ai-radio/news/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>unizom</itunes:author>
     <itunes:image href="https://teruhikonomizu-ops.github.io/ai-radio/news/artwork.png"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>12/7(月) eBayが子ども向けAIおもちゃ禁止／九州北部で大雨</title>
+      <description>12/7(月) eBayが子ども向けAIおもちゃ禁止／九州北部で大雨
+
+【AI】
+・eBayが、16歳以下向けでAIチャットボットとつながるおもちゃの出品を禁止。Amazonでも多くが売り場から外れる
+・YouTubeが、完全にAIで作られた曲を有料会員の収益分配から外す。歌声のなりすましを見つける仕組みも開始
+・英MI6のメトレウェリ長官が、AIの「再帰的自己改善」が目前と警告。開発企業に3つの対応を求める
+
+【ニュース】
+・前線の影響で九州北部が大雨。熊本県に「レベル4土砂災害危険警報」、土砂災害に厳重警戒
+・日銀が今月、政策金利を1.5%程度へ上げる方針と伝えられる
+・食料品の消費税を1%に下げる法案、12日の会期末を前に与野党の攻防が大詰め
+・前橋市の地下排水路にいたクマが逃げ出し2人けが、緊急銃猟で駆除。市長が謝罪
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-07/news-2026-12-07.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-07/news-2026-12-07.mp3" length="10107967" type="audio/mpeg"/>
+      <itunes:duration>0:10:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/6(日) エヌビディア内部統制不備／情報流出相次ぐ</title>
       <description>12/6(日) エヌビディア内部統制不備／情報流出相次ぐ
