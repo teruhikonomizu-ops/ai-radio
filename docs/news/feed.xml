@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/8(火) グーグル等が暗号証明書の信頼停止へ／消費税減税の支援金</title>
+      <description>12/8(火) グーグル等が暗号証明書の信頼停止へ／消費税減税の支援金
+
+【AI】
+・暗号の弱点の続報。GoogleとMozillaが、楕円曲線暗号「P-256」を使う証明書の信頼をやめていく方針
+・OpenAI、Nvidia、Microsoft、Notionの4社が、AIエージェントをつなぐ規格「Interoperable Context」への対応を約束
+・楽天グループの会員情報とされるデータがダークウェブで販売か。楽天は「確認されていない」との見解
+
+【ニュース】
+・前線が停滞し、九州・中国地方などで激しい雨のおそれ
+・食料品の消費税減税法案。支援金の年収上限は480万円程度、対象は3400万人程度の想定。会期末は12日
+・アメリカの連邦準備制度理事会が8日から会合。利上げの見方が大勢、円相場への影響に注目
+・出産無償化。保険でまかなう基本単価を55万円程度、妊婦への現金給付も調整
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Tue, 08 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-08/news-2026-12-08.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-08/news-2026-12-08.mp3" length="10362087" type="audio/mpeg"/>
+      <itunes:duration>0:10:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/7(月) eBayが子ども向けAIおもちゃ禁止／九州北部で大雨</title>
       <description>12/7(月) eBayが子ども向けAIおもちゃ禁止／九州北部で大雨
 
