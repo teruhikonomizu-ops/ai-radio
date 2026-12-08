@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/9(水) Nano Banana 3発表／消費税減税法案の行方</title>
+      <description>12/9(水) Nano Banana 3発表／消費税減税法案の行方
+
+【AI】
+・Google、画像生成AIの新モデル「Nano Banana 3」を発表。物ごとの編集、透明背景、レイヤー分け、何度直してもぶれにくい仕上がり
+・New York Times、SpaceXのAI部門を著作権侵害で提訴。Grokの学習に記事を無断で使ったと主張し、賠償とモデルの破棄を求める
+・AnthropicのDario Amodei CEO、中国を含む世界的なAI開発の一時停止に条件付きで賛成。実現性は低いとして、規制と輸出規制による減速を改めて提案
+
+【ニュース】
+・食料品の消費税減税法案、9日に参院特別委員会で4時間の質疑。支援金の年収上限は480万円程度を想定。国民・公明の賛同のめどは立たず
+・70歳以上の医療費の窓口負担、自民・維新の実務者が3割負担の対象拡大を検討。所得基準の引き下げが焦点
+・7〜9月期のGDP改定値は年率マイナス0.8%。速報値のマイナス0.1%から下方修正
+・8日は各地で季節外れの暖かさ、東京都心は21.9度。9日は一気に冬の寒さに
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Wed, 09 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-09/news-2026-12-09.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-09/news-2026-12-09.mp3" length="10273479" type="audio/mpeg"/>
+      <itunes:duration>0:10:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/8(火) グーグル等が暗号証明書の信頼停止へ／消費税減税の支援金</title>
       <description>12/8(火) グーグル等が暗号証明書の信頼停止へ／消費税減税の支援金
 
