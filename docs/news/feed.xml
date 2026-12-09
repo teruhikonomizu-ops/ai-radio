@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/10(木) Claude暗号研究を禁止／円安161円台</title>
+      <description>12/10(木) Claude暗号研究を禁止／円安161円台
+
+【AI】
+・Anthropic、Claudeで暗号を破る方法を研究することを禁止（Opus 5.5・Fable 5.2・Mythos 5.2が対象）
+・Windowsの12月の更新、直した脆弱性は過去最多の1541件。OpenAIのAIで見つかった脆弱性も
+・Microsoftのブラッド・スミス社長「AIの制御を失った」、AIの法規制を急ぐよう訴え
+
+【ニュース】
+・円相場、1ドル161円台前半まで値下がり。FRBの利上げペースが早まるとの見方から
+・JAL・ANAなど5社でシステム障害。JALは国内線116便が欠航
+・会社員の健康保険、扶養家族の人数に応じて保険料を上乗せする仕組みを厚労省が検討
+・地震調査委員会、熊本県の震度5弱は7月の熊本地震以降の一連の活動と評価
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Thu, 10 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-10/news-2026-12-10.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-10/news-2026-12-10.mp3" length="9448846" type="audio/mpeg"/>
+      <itunes:duration>0:09:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/9(水) Nano Banana 3発表／消費税減税法案の行方</title>
       <description>12/9(水) Nano Banana 3発表／消費税減税法案の行方
 
