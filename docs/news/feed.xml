@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/11(金) Anthropic向けDC工事停止／米利上げで円161円台</title>
+      <description>12/11(金) Anthropic向けDC工事停止／米利上げで円161円台
+
+【AI】
+・Anthropic向けに建設中だったNscaleのデータセンター(米ウェストバージニア州)の工事が、資金難で一時停止
+・OpenAIがChatGPTに、暴力につながる会話への警告・会話終了・アカウント一時停止の仕組みを導入
+・Anthropicが、AIの安全性研究の論文やデータが事前学習を通じて有害な振る舞いを教えるおそれを指摘
+
+【ニュース】
+・FRBが利上げ、来年も2回の想定で円相場は一時1ドル161円台後半に。米消費者物価は3.7%上昇
+・食料品の消費税減税法案、11日に高市首相への質疑で合意。会期末を前に採決か延長かで大詰め
+・トランプ大統領が米中の貿易休戦(来年1月10日期限)を延長する考え。来週の米中首脳会談へ
+・中小企業の賃上げ促進税制、自民党税制調査会で延長を求める意見が相次ぐ
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-11/news-2026-12-11.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-11/news-2026-12-11.mp3" length="10296467" type="audio/mpeg"/>
+      <itunes:duration>0:10:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/10(木) Claude暗号研究を禁止／円安161円台</title>
       <description>12/10(木) Claude暗号研究を禁止／円安161円台
 
