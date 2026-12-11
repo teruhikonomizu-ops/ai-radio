@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/12(土) アモデイ氏がタイム誌「ことしの人」／円安161円台</title>
+      <description>12/12(土) アモデイ氏がタイム誌「ことしの人」／円安161円台
+ 
+【AI】
+・米タイム誌の2026年「ことしの人」に、AnthropicのDario Amodei CEO
+・楽天証券の情報漏えい、資産情報が漏れた約271万件に1人2000円相当を支払いへ
+・Windowsの深刻な脆弱性、修正後に世界で悪用が拡大。政府も更新を呼びかけ
+
+【ニュース】
+・円相場が一時1ドル161円台後半、7月以来の円安水準。財務相がけん制、日銀は17日から会合
+・食料品の消費税減税関連法案、参院特別委で否決。会期は23日まで延長
+・防衛費、来年度からの5年間で66兆3000億円程度に
+・13日から14日、九州などで警報級の大雨のおそれ
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Sat, 12 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-12/news-2026-12-12.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-12/news-2026-12-12.mp3" length="10553512" type="audio/mpeg"/>
+      <itunes:duration>0:11:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/11(金) Anthropic向けDC工事停止／米利上げで円161円台</title>
       <description>12/11(金) Anthropic向けDC工事停止／米利上げで円161円台
 
