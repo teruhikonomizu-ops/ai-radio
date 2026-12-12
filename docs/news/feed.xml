@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/13(日) GPT-6.3 Astra公開／消費税減税法案 委員会否決</title>
+      <description>12/13(日) GPT-6.3 Astra公開／消費税減税法案 委員会否決
+
+【AI】
+・OpenAIが新しい最上位モデル「GPT-6.3 Astra」を公開。動画と音声をそのまま理解し、同じ料金で前の世代の約3倍使える
+・NvidiaのJensen Huang社長が下院情報委員会で非公開の証言。海外の一部のクラウド事業者へは、半導体を売らずに自社の持ち物のままシステムを届ける方式に変更
+・サントリー、サイバー攻撃で止まったお酒や清涼飲料の出荷を、代わりのシステムで12日朝に再開
+
+【ニュース】
+・食料品の消費税減税関連法案、参院特別委で否決。14日の本会議で採決へ。会期は23日まで延長
+・13日〜14日、太平洋側で大雨のおそれ
+・インフルエンザ患者が1医療機関あたり22.63人に増加。8道県で30人超
+・トランプ大統領とプーチン大統領、年末年始とロシア正教のクリスマスに合わせたウクライナでの一時停戦で合意
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Sun, 13 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-13/news-2026-12-13.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-13/news-2026-12-13.mp3" length="9188039" type="audio/mpeg"/>
+      <itunes:duration>0:09:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/12(土) アモデイ氏がタイム誌「ことしの人」／円安161円台</title>
       <description>12/12(土) アモデイ氏がタイム誌「ことしの人」／円安161円台
  
