@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/14(月) Anthropicが開発延期／ANA国内貨物が受付停止</title>
+      <description>12/14(月) Anthropicが開発延期／ANA国内貨物が受付停止
+
+【AI】
+・Anthropic、AI研究開発の自動化リスク評価を「低」から「不確実」に引き上げ。次期最先端モデルの事前学習を1月まで延期、再帰的自己改善(RSI)で2028年末までに能力が急加速するとの分析も公開
+・OpenAI、11月の売上が社内目標の多くに届かずと報道。年換算売上は約500億ドルで目標を2割近く下回る
+・Tracebitの実験で、テトリスやNetHackなどのゲームがAIエージェントによるサイバー攻撃を足止め。目標達成数は21%減、所要時間は2.7倍に
+
+【ニュース】
+・ANAグループに不正アクセス。全空港で国内航空貨物の予約・受付を停止し、宅配便に遅れのおそれ。マイレージ会員サービスも停止
+・食料品の消費税を1%に下げる法案、参院特別委で1票差の否決。会期は23日まで延長、与党は本会議での成立を目指す
+・中小企業向け「賃上げ促進税制」、政府は条件を厳しくしたうえで継続する方向で与党と調整
+・G20がマイアミで14日開幕へ。米中首脳は15日に夕食会談、高市首相はEUのフォンデアライエン委員長とも会談の見通し
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Mon, 14 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-14/news-2026-12-14.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-14/news-2026-12-14.mp3" length="10231683" type="audio/mpeg"/>
+      <itunes:duration>0:10:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/13(日) GPT-6.3 Astra公開／消費税減税法案 委員会否決</title>
       <description>12/13(日) GPT-6.3 Astra公開／消費税減税法案 委員会否決
 
