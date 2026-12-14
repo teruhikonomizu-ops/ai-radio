@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/15(火) Meta、本の大量スキャン計画／食料品消費税1%に</title>
+      <description>12/15(火) Meta、本の大量スキャン計画／食料品消費税1%に
+
+【AI】
+・Metaが数百万冊の本を買って読み取り、AIの学習に使う計画「Project Vellum」を立てていたと報道。著作権の裁判で社内文書が明らかに
+・Claude CodeやCursorなどAIコーディングツールの設定ファイルを書き換える攻撃「AI Hulud」。GitHubで約385件のリポジトリに悪意あるファイル
+・OpenAIが、拡張リーマン予想やabc予想などを証明したとするAI生成の論文原稿12本を公開。完成論文ではなく生の研究データとの位置づけ
+
+【ニュース】
+・食料品の消費税減税関連法が異例の逆転可決で成立。2027年4月から2年間、8%から1%に
+・ANA Cargoが不正アクセスの試みを受け、国内貨物の予約・受託を全空港で停止
+・介護保険の2割負担を拡大した場合、負担増を当面月7000円までに抑える方針を厚労省が示す
+・中国・甘粛省でM5.8の地震、62人死亡
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Tue, 15 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-15/news-2026-12-15.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-15/news-2026-12-15.mp3" length="9633166" type="audio/mpeg"/>
+      <itunes:duration>0:10:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/14(月) Anthropicが開発延期／ANA国内貨物が受付停止</title>
       <description>12/14(月) Anthropicが開発延期／ANA国内貨物が受付停止
 
