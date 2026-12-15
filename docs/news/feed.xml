@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/16(水) Nvidia中国出荷停止／円が一時162円台</title>
+      <description>12/16(水) Nvidia中国出荷停止／円が一時162円台
+
+【AI】
+・Nvidia、輸出ルール上は認められている中国向けAI半導体の出荷を停止と報道。理由は不明
+・Claudeで自分用のスマホウィジェット(小さなアプリ)が作れるように。iOS・Android対応
+・Windowsのウェブサーバー機能の重大な欠陥「NemesIIS」狙う攻撃が続く。米政府サイトにも被害
+
+【ニュース】
+・円相場が一時1ドル＝162円台、7月30日以来の円安水準
+・新潟の地域航空会社トキエアが民事再生法の適用を申請。負債約93億円、全3路線の運航は継続
+・卵1パック314円、調査開始以来の最高値に
+・ふるさと納税の仲介サイト手数料に上限、3年で段階的に寄付額の3％へ(自民党税制調査会)
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-16/news-2026-12-16.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-16/news-2026-12-16.mp3" length="9914034" type="audio/mpeg"/>
+      <itunes:duration>0:10:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/15(火) Meta、本の大量スキャン計画／食料品消費税1%に</title>
       <description>12/15(火) Meta、本の大量スキャン計画／食料品消費税1%に
 
