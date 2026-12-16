@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/17(木) 4州がAI大手を提訴／円安一時162円台</title>
+      <description>12/17(木) 4州がAI大手を提訴／円安一時162円台
+
+【AI】
+・米4州（ニューメキシコ、ロードアイランド、ケンタッキー、ニューハンプシャー）の司法長官が、OpenAI・Anthropic・Google・Meta・SpaceXなどを提訴。強力なAIの開発の停止を求める
+・Googleが米FTCに10億ドルを支払うことで合意。学校や保護者が、AI Overviews・AIモードなどを外した検索を選べるようにする
+・Anthropicが7つの政策を提言。AI企業の中に社員と同じ権限を持つ独立した監査役を置くことを、2027年までに法律で義務づけるよう求める
+
+【ニュース】
+・円安が進み、一時1ドル162円台に。11月の貿易収支は1兆2166億円の赤字で、7か月連続
+・中小企業向け「賃上げ促進税制」は、条件を厳しくして続けたうえで、その次の期限には廃止も含めて検討へ（続報）
+・安保3文書の改定をめぐり、自民と維新が非核三原則や原子力潜水艦について協議。閣議決定を視野に詰めの調整
+・11月の訪日外国人旅行者は362万人あまりで、11月として過去最高。中国は減ったが、韓国などが押し上げ
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-17/news-2026-12-17.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-17/news-2026-12-17.mp3" length="10603667" type="audio/mpeg"/>
+      <itunes:duration>0:11:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/16(水) Nvidia中国出荷停止／円が一時162円台</title>
       <description>12/16(水) Nvidia中国出荷停止／円が一時162円台
 
