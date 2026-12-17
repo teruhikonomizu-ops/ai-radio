@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/18(金) Claudeが声で操作可能に／日銀きょう利上げ判断</title>
+      <description>12/18(金) Claudeが声で操作可能に／日銀きょう利上げ判断
+
+【AI】
+・Claudeに声の新機能。ほかのアプリに声で文字を打ち込む「Quick Write」(試験版)、声での作業依頼、スマートフォンでの「Live Translate」(試験版)
+・米4州の司法長官が、OpenAI・Anthropic・Googleや中国のDeepSeekなどAI企業9社を提訴。危険性の高いモデルの開発・公開を、安全を確かめるまで止めるよう求める
+・EUがTikTokに、デジタルサービス法で過去最大の制裁金19億1千万ユーロ(約3300億円)。無限スクロールなど、やめにくくなる設計を問題視
+
+【ニュース】
+・日銀がきょう18日、政策金利を1.5%程度へ引き上げるかどうか最終判断。決まれば今年3回目の利上げ
+・東京と地方の税収の差を縮めるため、法人事業税を地方に配り直す割合を約30%から約52%に。きょう18日に与党の税制改正大綱を決める方針
+・中国商務省が、1月10日に期限を迎える米中貿易摩擦の「休戦」を延長する方針。新しい期限はまだ示されず
+・明治が来年2月から、乳製品を中心に100品目を最大約29%値上げ
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-18/news-2026-12-18.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-18/news-2026-12-18.mp3" length="10606175" type="audio/mpeg"/>
+      <itunes:duration>0:11:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/17(木) 4州がAI大手を提訴／円安一時162円台</title>
       <description>12/17(木) 4州がAI大手を提訴／円安一時162円台
 
