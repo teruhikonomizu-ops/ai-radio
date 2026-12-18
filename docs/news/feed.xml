@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/19(土) ChatGPTが映像会話に対応／後発地震注意情報</title>
+      <description>12/19(土) ChatGPTが映像会話に対応／後発地震注意情報
+
+【AI】
+・OpenAIが新モデル「GPT-Live-1.2」を公開。ChatGPTでカメラ映像を見せながら、同時に話して聞ける会話が可能に
+・米ラトニック商務長官、中国へ密輸されたAI半導体を使えなくする仕組みをメーカーに求める考え。専門家やNvidiaは反発
+・通販サイトでカード情報を盗む攻撃が再び増加。9月以降100超のサイトで被害、外部の部品経由の侵入も
+
+【ニュース】
+・北海道東方沖でM7.4の地震、別海町で震度5強。「北海道・三陸沖後発地震注意情報」が発表、7道県182自治体が対象
+・高市首相、電気・ガス料金の支援を1か月延長し来年3月にも実施する考え。ガソリンは春先まで1リットル175円に
+・国土交通省が「置き配」のトラブルを防ぐ指針を公表
+・11月の消費者物価指数(生鮮食品除く)は前年同月比2.6%上昇
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Sat, 19 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-19/news-2026-12-19.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-19/news-2026-12-19.mp3" length="9928245" type="audio/mpeg"/>
+      <itunes:duration>0:10:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/18(金) Claudeが声で操作可能に／日銀きょう利上げ判断</title>
       <description>12/18(金) Claudeが声で操作可能に／日銀きょう利上げ判断
 
