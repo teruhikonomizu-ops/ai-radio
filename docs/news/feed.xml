@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/20(日) 米が日本企業3社を輸出規制／関東で雪のおそれ</title>
+      <description>12/20(日) 米が日本企業3社を輸出規制／関東で雪のおそれ
+
+【AI】
+・米商務省、先端半導体の流出に関わったなどとして、日本企業3社を含む47の法人・個人を輸出規制の対象に
+・OpenAIの「GPT-6.3 Astra」、暗証番号や手書き文字を動画から読み取れるとする投稿が話題に。検証では結果にばらつき
+・Google、速さと低コストを重視した「Gemini Helium」を発表。無料版Geminiアプリでも利用可能
+
+【ニュース】
+・20日昼過ぎから関東甲信などで大雪のおそれ。東京23区でも積雪の可能性。北海道は暴風・猛吹雪に警戒
+・北海道東方沖でM7.4の地震。「北海道・三陸沖後発地震注意情報」が発表
+・国交相、「置き配」などのトラブル防止に向けたガイドラインを公表
+・自民・維新が与党税制改正大綱を決定。法人事業税の地方への再配分の割合を約30%から約52%に
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-20/news-2026-12-20.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-20/news-2026-12-20.mp3" length="9927409" type="audio/mpeg"/>
+      <itunes:duration>0:10:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/19(土) ChatGPTが映像会話に対応／後発地震注意情報</title>
       <description>12/19(土) ChatGPTが映像会話に対応／後発地震注意情報
 
