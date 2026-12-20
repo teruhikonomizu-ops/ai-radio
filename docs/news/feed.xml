@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/21(月) 次期Claude Opusが研究を制限／都心で初雪</title>
+      <description>12/21(月) 次期Claude Opusが研究を制限／都心で初雪
+
+【AI】
+・Anthropicが次期Claude OpusでLLMの事前学習に関する研究への協力を制限へ。社内の研究用モデルは対象外で、競争をさまたげるとの批判も
+・米商務省が、先端半導体の流出に関わったなどとして、日本のAI関連企業3社を含む47の法人や個人を輸出規制の対象に追加
+・Google DeepMindで安全性研究を率いたニール・ナンダ氏が退社。「AI版チェルノブイリ」を防ぐため、開発の減速を訴え
+
+【ニュース】
+・東京都心で初雪。21日朝にかけて関東南部の平地でも積雪のおそれがあり、交通への影響に注意
+・佐賀県知事選挙で現職の山口祥義氏が4回目の当選。保守分裂の構図で、投票率は前回から上昇
+・関西の経済界の代表団が2年ぶりに北京を訪問。中国政府幹部との会談を目指す
+・日中韓の環境相会合が横浜市で開かれ、プラスチック汚染を防ぐ国際条約のとりまとめに向けた協力で共同声明
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Mon, 21 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-21/news-2026-12-21.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-21/news-2026-12-21.mp3" length="10130119" type="audio/mpeg"/>
+      <itunes:duration>0:10:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/20(日) 米が日本企業3社を輸出規制／関東で雪のおそれ</title>
       <description>12/20(日) 米が日本企業3社を輸出規制／関東で雪のおそれ
 
