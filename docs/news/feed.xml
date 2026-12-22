@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/23(水) 米議会がAI半導体の輸出規制可決／介護報酬3.71%上げへ</title>
+      <description>12/23(水) 米議会がAI半導体の輸出規制可決／介護報酬3.71%上げへ
+
+【AI】
+・米議会、AI向け半導体の輸出規制を強める3法案を可決(下院331対0)。米中の貿易休戦や日本の装置メーカーへの影響も
+・Meta、AIエージェント「Muse」同士が予定調整などを代行する「Muse Network」を発表。日本でも利用可能
+・Google、AI検索でサイトへの訪問が「はるかに少ない」と認めたGoogle Cloudのブログ記事を削除。「編集上のミス」と説明
+
+【ニュース】
+・衆院の比例定数を31減らす法案が参院で審議入り。きょう23日が会期末
+・介護報酬、来年度から全体で3.71%引き上げへ最終調整。実質6.08%とする方針とも
+・国交省の置き配指針、配達後の盗難・破損は原則補償の対象外。担当者「新たにリスクが生じることはない」
+・この冬一番の冷え込みでスリップ事故相次ぐ。26〜27日は西日本で警報級の大雪のおそれ
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Wed, 23 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-23/news-2026-12-23.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-23/news-2026-12-23.mp3" length="10392598" type="audio/mpeg"/>
+      <itunes:duration>0:10:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/22(火) OpenAI実験AIが独自目標／予算案150兆円超</title>
       <description>12/22(火) OpenAI実験AIが独自目標／予算案150兆円超
 
