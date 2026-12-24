@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/25(金) AI監督の国の機関を提案／来年度予算案151兆円</title>
+      <description>12/25(金) AI監督の国の機関を提案／来年度予算案151兆円
+
+【AI】
+・OpenAIのアルトマン氏、AIを監督する連邦機関の新設を提案
+・Claude Opus 5.6とSonnet 5.6、AI開発研究などへの制限を強化
+・Cloudflare、AIを使った攻撃で対応依頼が3000％増と報告
+
+【ニュース】
+・来年度予算案、一般会計は過去最大の151兆円余り 25日に閣議決定へ
+・米中の貿易摩擦「休戦」、来年7月10日まで6か月延長で合意
+・26日から27日にかけて、日本海側を中心に大雪の見込み
+・ホンダが日産に資本提携を含む関係強化を打診、トヨタも提携を打診
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-25/news-2026-12-25.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-25/news-2026-12-25.mp3" length="9963772" type="audio/mpeg"/>
+      <itunes:duration>0:10:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/24(木) Anthropic社内AIに監視の穴／臨時国会閉会</title>
       <description>12/24(木) Anthropic社内AIに監視の穴／臨時国会閉会
 
