@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/27(日) 米の対中半導体規制法案／日本海側で大雪</title>
+      <description>12/27(日) 米の対中半導体規制法案／日本海側で大雪
+
+【AI】
+・トランプ大統領、中国などへの先端半導体の輸出規制を強化する法案に署名の意向 中国は対抗措置を警告
+・AIチャットボットは言い返されると安全な医療助言を取り下げやすい ハーバード大学医学部の研究
+・Microsoft、AIエージェントを使ったサイバー攻撃の会話記録を分析し公開
+
+【ニュース】
+・日本海側を中心に大雪 空の便の欠航や鉄道の運休など交通に影響
+・来年度の税制改正大綱を閣議決定 備品を一度に経費にできる基準の引き上げなど
+・協会けんぽ、来年度の全国平均保険料率は9.9％で据え置き
+・ホンダ、日産とEV用電池で連携を検討 株式取得も交渉したい考え
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-27/news-2026-12-27.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-27/news-2026-12-27.mp3" length="10612862" type="audio/mpeg"/>
+      <itunes:duration>0:11:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/26(土) 米が半導体の輸出規制強化へ／日本海側で大雪のおそれ</title>
       <description>12/26(土) 米が半導体の輸出規制強化へ／日本海側で大雪のおそれ
 
