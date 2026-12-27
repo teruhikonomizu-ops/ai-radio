@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/28(月) 中国決済網にAI攻撃か／三井住友FG、印銀行買収検討</title>
+      <description>12/28(月) 中国決済網にAI攻撃か／三井住友FG、印銀行買収検討
+
+【AI】
+・中国の決済会社50社以上に、AIを使ったとみられるサイバー攻撃
+・AIチャットは押し返されると安全な医療の助言を引っ込める、米研究
+・SKハイニックス、AI向け新型メモリー「HBM4E」の量産を前倒しで開始
+
+【ニュース】
+・三井住友FG、インド大手のイエス銀行の買収を検討
+・年越しは荒天のおそれ、正月は寒波の予想
+・宮崎県知事選で東国原英夫氏が当選、16年ぶり復帰へ
+・フーシ派がサウジアラビアの首都を攻撃、迎撃の際に2人死亡
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-28/news-2026-12-28.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-28/news-2026-12-28.mp3" length="10593218" type="audio/mpeg"/>
+      <itunes:duration>0:11:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/27(日) 米の対中半導体規制法案／日本海側で大雪</title>
       <description>12/27(日) 米の対中半導体規制法案／日本海側で大雪
 
