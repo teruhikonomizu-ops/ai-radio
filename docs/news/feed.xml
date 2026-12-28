@@ -11,6 +11,29 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/29(火) 対中半導体規制が成立へ／米がキューバ攻撃</title>
+      <description>12/29(火) 対中半導体規制が成立へ／米がキューバ攻撃
+
+【AI】
+・アメリカの対中半導体輸出規制の強化法案、トランプ大統領の署名なしで成立へ
+・Amazonが外部のAI「Instinct」と買い物で提携、OpenAIやMetaとも協議と報道
+・Google、Geminiを暗号破りに使わせないための専用の安全対策を導入
+
+【ニュース】
+・アメリカがキューバの軍事施設などを攻撃、キューバは外交関係の断絶を表明
+・円安が進み1ドル162円台後半、およそ5か月ぶりの水準
+・食料品の値上げ、2年連続で2万品目超え。来年は減税前に集中か
+・関文部科学大臣が辞任、後任に高階恵美子氏
+・元日は全国的に冬の嵐に注意
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-29/news-2026-12-29.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-29/news-2026-12-29.mp3" length="10068261" type="audio/mpeg"/>
+      <itunes:duration>0:10:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/28(月) 中国決済網にAI攻撃か／三井住友FG、印銀行買収検討</title>
       <description>12/28(月) 中国決済網にAI攻撃か／三井住友FG、印銀行買収検討
 
