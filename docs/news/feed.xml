@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>12/31(木) Geminiのコード流出／元日から寒波で大雪</title>
+      <description>12/31(木) Geminiのコード流出／元日から寒波で大雪
+
+【AI】
+・Googleにサイバー攻撃、「Gemini 4」2モデルのコードが流出
+・GMOへのサイバー攻撃、北朝鮮系の痕跡を確認と報道
+・AIにネットショップを1年任せる模擬実験、資産14倍の例も破産の例も
+
+【ニュース】
+・元日以降は強い寒波、日本海側を中心に大雪、北日本は猛吹雪のおそれ
+・来年1〜3月の食品値上げは4445品目、ことしの同じ時期の約3倍
+・三井住友銀行、インドの大手イエス銀行を子会社化へ
+・アメリカのキューバ攻撃、国連安保理で国際法違反の指摘相次ぐ
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-31/news-2026-12-31.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2026-12-31/news-2026-12-31.mp3" length="10298557" type="audio/mpeg"/>
+      <itunes:duration>0:10:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/30(水) Claudeの端末情報収集を停止／食品値上げ4445品目</title>
       <description>12/30(水) Claudeの端末情報収集を停止／食品値上げ4445品目
 
