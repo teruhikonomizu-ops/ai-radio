@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>1/1(金) Gemini流出をFBIが捜査か／食料品の消費税1%へ</title>
+      <description>1/1(金) Gemini流出をFBIが捜査か／食料品の消費税1%へ
+
+【AI】
+・Googleの「Gemini 4」コード流出、FBIが捜査と伝えられる(続報)
+・PlayStationの個人情報、AIの学習に使えるように規約を変更
+・Claudeの中で文書・表・スライドが作れる機能に期待と心配
+
+【ニュース】
+・元日から日本海側を中心に大雪・猛吹雪のおそれ、新幹線にも影響の可能性
+・食料品の消費税、4月から2年間1%に 高市首相が年頭所感で減税実施の姿勢
+・出産無償化へ、新しい仕組みは2028年2月開始 基本単価は55万円
+・アメリカで中国車の販売を原則禁止する法律が成立
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2027-01-01/news-2027-01-01.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2027-01-01/news-2027-01-01.mp3" length="10029809" type="audio/mpeg"/>
+      <itunes:duration>0:10:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/31(木) Geminiのコード流出／元日から寒波で大雪</title>
       <description>12/31(木) Geminiのコード流出／元日から寒波で大雪
 
