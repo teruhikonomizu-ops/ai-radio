@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>1/2(土) Claudeの会話の題名を誤送信／はがき120円へ</title>
+      <description>1/2(土) Claudeの会話の題名を誤送信／はがき120円へ
+
+【AI】
+・Anthropic、Claudeの会話の題名や位置情報を誤って外部の会社に送信
+・アメリカの多くの州で、AIとSNSを規制する新しい法律が始まる
+・Googleの「Gemini 4」のプログラム盗難、FBIが捜査と伝えられる
+
+【ニュース】
+・北日本と東日本、3日ごろにかけて大雪のおそれ 新幹線にも影響の可能性
+・日本郵便、はがきを85円から120円に値上げする方針 10月にも
+・アメリカ、カナダ製自動車の追加関税を35%に引き上げる意向
+・こどもNISAが1日に始まる 年間60万円まで
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2027-01-02/news-2027-01-02.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2027-01-02/news-2027-01-02.mp3" length="10001388" type="audio/mpeg"/>
+      <itunes:duration>0:10:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>1/1(金) Gemini流出をFBIが捜査か／食料品の消費税1%へ</title>
       <description>1/1(金) Gemini流出をFBIが捜査か／食料品の消費税1%へ
 
