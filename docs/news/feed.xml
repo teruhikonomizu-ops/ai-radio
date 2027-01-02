@@ -11,6 +11,28 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>1/3(日) 米の対中半導体規制法が成立／イラン攻撃再開</title>
+      <description>1/3(日) 米の対中半導体規制法が成立／イラン攻撃再開
+
+【AI】
+・アメリカで対中半導体輸出の規制強化法が成立、日本の装置メーカーにも影響か
+・Anthropic、Claudeのパソコン用アプリで端末情報を集めるテストをしていたとして謝罪(続報)
+・AIボイスレコーダーのPlaudに不正アクセス、録音や文字起こしに侵入
+
+【ニュース】
+・アメリカとイスラエルがイラン攻撃を再開、トランプ大統領は最高指導者が死亡と投稿
+・北海道から北陸で積雪急増、3日昼ごろにかけてピーク
+・食料品の消費税1%は4月から、公明党代表は2年後への備えを要求
+・日本航空の手荷物システムに不具合、羽田発着を中心に49便欠航
+
+※AIが各社の公式配信やウェブ上の公開情報をもとに要約しています。誤りを含む可能性があります</description>
+      <pubDate>Sun, 03 Jan 2027 05:00:00 +0900</pubDate>
+      <guid isPermaLink="false">https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2027-01-03/news-2027-01-03.mp3</guid>
+      <enclosure url="https://github.com/teruhikonomizu-ops/ai-radio/releases/download/news-2027-01-03/news-2027-01-03.mp3" length="10286018" type="audio/mpeg"/>
+      <itunes:duration>0:10:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>1/2(土) Claudeの会話の題名を誤送信／はがき120円へ</title>
       <description>1/2(土) Claudeの会話の題名を誤送信／はがき120円へ
 
